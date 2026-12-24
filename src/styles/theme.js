@@ -1,0 +1,48 @@
+export const TAPE_COLORS_LIGHT = ["#FFD6E8", "#D9F0DD", "#FFE9B3", "#E3D6F5", "#FFFFFF"];
+export const TAPE_COLORS_DARK = ["#E85A9B", "#7FD9A8", "#F0C96B", "#B896E0", "#4A2E44"];
+
+export const LIGHT_THEME = {
+  pageBg: "#FFF3ED",
+  pageDot: "rgba(122,31,75,0.06)",
+  cardBg: "#FFFFFF",
+  cardShadow: "0 6px 16px rgba(122,31,75,0.14)",
+  ink: "#2B1B2F",
+  headline: "#7A1F4B",
+  subtitle: "#8a6b78",
+  tabBorder: "#E9C7D8",
+  tabText: "#7A1F4B",
+  footerText: "#b799a9",
+  modalBg: "#FFF8F3",
+  inputBg: "#FFFFFF",
+  inputBorder: "#F3D9E6",
+  inputText: "#2B1B2F",
+  uploadBg: "#FBE4EE",
+  uploadBorder: "#F3C6DC",
+  lineColor: "#f3d9e6",
+  tagBg: "#FBE4EE",
+  sparkleOpacity: 0.5,
+  tapeColors: TAPE_COLORS_LIGHT,
+};
+
+export const DARK_THEME = {
+  pageBg: "#1A1020",
+  pageDot: "rgba(255,214,232,0.05)",
+  cardBg: "#2A1B2E",
+  cardShadow: "0 6px 18px rgba(0,0,0,0.45)",
+  ink: "#F5E6EE",
+  headline: "#FF8FC4",
+  subtitle: "#C79FB4",
+  tabBorder: "#4A2E44",
+  tabText: "#F0B8D6",
+  footerText: "#8a6b78",
+  modalBg: "#241A28",
+  inputBg: "#1F1522",
+  inputBorder: "#4A2E44",
+  inputText: "#F5E6EE",
+  uploadBg: "#3A2438",
+  uploadBorder: "#5A3450",
+  lineColor: "#3a2438",
+  tagBg: "#3A2438",
+  sparkleOpacity: 0.85,
+  tapeColors: TAPE_COLORS_DARK,
+};
