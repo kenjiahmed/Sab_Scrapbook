@@ -1,4 +1,4 @@
-# sabrina, mostly.
+# sabscrapbook.
 
 A little scrapbook/pinboard web app: photos + notes, organized into albums/eras, saved to your browser's localStorage.
 
